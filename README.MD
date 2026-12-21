@@ -1,12 +1,5 @@
 <p align="center">
-<img 
-    src="./assets/cover.jpeg"
-    width="300"
-/>
-</p>
-
-<p align="center">
-  <a href="./output/clipchamp_poscad.m4a">
+  <a href="./output/ElevenLabs_podcast_editado.MP3 ">
     <img src="./assets/cover.jpeg" width="300" alt="Ouvir Guerra nas Bases" />
   </a>
 </p>
@@ -43,7 +36,8 @@ prompts-for-podcast-generate-by-ia/
 ├── assets/
 │   └── cover.jpeg                          # Capa do podcast
 ├── output/
-│   └── ElevenLabs_podcast_editado.MP3      # Áudio final editado no Clipchamp
+│   └── ElevenLabs_podcast_editado.MP3      
+│   └── clipchamp_poscad.m4a                # Áudio final editado no Clipchamp
 ├── src/prompts/                            # Prompts organizados por etapa
 │   ├── 01-nome-podcast.md
 │   ├── 02-roteiro-episodio.md
