@@ -6,12 +6,13 @@
 </p>
 
 <p align="center">
-    preview do podcast
+  <a href="./output/clipchamp_poscad.m4a">
+    <img src="./assets/cover.jpeg" width="300" alt="Ouvir Guerra nas Bases" />
+  </a>
 </p>
-
-<div align="center">
-    <audio src="output/ElevenLabs_podcast_editado.MP3" controls title="Podcast editado"></audio>
-</div>
+<p align="center">
+  <em>Clique na capa acima para ouvir o episódio piloto</em>
+</p>
 
 # 🎙️ Guerra nas Bases — Podcast Gerado por IA
 
