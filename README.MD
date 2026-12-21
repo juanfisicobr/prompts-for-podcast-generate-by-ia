@@ -11,31 +11,26 @@
 </p>
 
 <div align="center">
-    <audio src="output/podcast_editado.MP3" controls title="Podcast editado"></audio>
+    <audio src="output/ElevenLabs_podcast_editado.MP3" controls title="Podcast editado"></audio>
 </div>
 # 🎙️ Guerra nas Bases — Podcast Gerado por IA
 
-Este repositório documenta o desafio da [DIO.me](https://www.dio.me/) focado em engenharia de prompt para a criação completa de um podcast utilizando Inteligência Artificial Generativa.
+Este repositório faz parte do desafio prático da **DIO.me** (*prompts-for-podcast-generate-by-ia*), cujo objetivo é documentar e aplicar técnicas de **Engenharia de Prompt** para conceber um podcast completo — do nome, roteiro e identidade visual até a síntese de voz — utilizando Inteligência Artificial generativa.
 
-O projeto foi adaptado para o universo da **Bibliometria e Pesquisa Acadêmica**, unindo divulgação científica, cultura pop e ferramentas práticas de mapeamento da ciência.
-
----
-
-## 📌 Sobre o Podcast
-
-- **Nome:** Guerra nas Bases
-- **Subtítulo:** Redes, métricas e o despertar da ciência
-- **Apresentador:** Juan
-- **Público-alvo:** Iniciantes na pesquisa acadêmica (estudantes de graduação e pós-graduação começando a mapear a literatura).
-- **Duração estimada:** 3 a 4 minutos.
+Neste projeto, todos os prompts originais foram adaptados para o universo da **bibliometria e pesquisa acadêmica**, unindo divulgação científica com referências à cultura pop.
 
 ---
 
-## 🛠️ Ferramentas Utilizadas
+## 🎯 Sobre o Projeto
 
-- **Roteiro, Nome e Engenharia de Prompt:** Gemini
-- **Geração de Capa:** Nano Banana / Midjourney (prompts adaptados para ambos)
-- **Versionamento:** GitHub
+* **Nome do Podcast:** Guerra nas Bases
+* **Subtítulo:** *Redes, métricas e o despertar da ciência*
+* **Público-alvo:** Iniciantes na pesquisa acadêmica (estudantes de graduação e pós-graduação que estão começando a mapear a literatura).
+* **Apresentador:** Juan
+* **Ferramentas Utilizadas:**
+  * **Texto / Roteiro / Prompts:** Gemini
+  * **Imagem / Capa:** Nano Banana (adaptado também para Midjourney)
+  * **Áudio / Narração:** [ElevenLabs](https://elevenlabs.io/)
 
 ---
 
@@ -43,18 +38,17 @@ O projeto foi adaptado para o universo da **Bibliometria e Pesquisa Acadêmica**
 
 ```text
 prompts-for-podcast-generate-by-ia/
-├── assets/
-│   └── capa-guerra-nas-bases.jpeg
-├── src/prompts/
+├── assets/                  # Capa gerada e áudio do episódio (ex: capa.png, episodio-01.mp3)
+├── src/prompts/                 # Prompts organizados por etapa
 │   ├── 01-nome-podcast.md
 │   ├── 02-roteiro-episodio.md
 │   └── 03-capa-podcast.md
-└── README.md
+└── README.md                # Documentação completa do desafio
 ```
 
 ---
 
-## 1️⃣ Etapa 1: Criação do Nome do Podcast
+## 🧠 Etapa 1: Criação do Nome do Podcast
 
 ### Prompt Utilizado
 ```markdown
@@ -74,15 +68,15 @@ O podcast vai abordar dicas práticas de ferramentas (como análise de redes, ma
 ```
 
 ### Saída Gerada
-1. **A Sociedade da Citação** — *A jornada pelos dados da pesquisa acadêmica* *(O Senhor dos Anéis)*
-2. **Guerra nas Bases** — *Redes, métricas e o despertar da ciência* *(Guerra nas Estrelas)* ✅ **Escolhido**
-3. **As Relíquias da Citação** — *Ferramentas e segredos do mapeamento científico* *(Harry Potter)*
-4. **O Retorno do Índice** — *Tendências e debates na publicação científica* *(O Senhor dos Anéis / Guerra nas Estrelas)*
-5. **O Cálice de Dados** — *Estatística aplicada e bastidores da pesquisa* *(Harry Potter)*
+1. **A Sociedade da Citação** — *A jornada pelos dados da pesquisa acadêmica* *(Ref: O Senhor dos Anéis)*
+2. **Guerra nas Bases** — *Redes, métricas e o despertar da ciência* *(Ref: Guerra nas Estrelas)* ✅ **Escolhido**
+3. **As Relíquias da Citação** — *Ferramentas e segredos do mapeamento científico* *(Ref: Harry Potter)*
+4. **O Retorno do Índice** — *Tendências e debates na publicação científica* *(Ref: O Senhor dos Anéis / Star Wars)*
+5. **O Cálice de Dados** — *Estatística aplicada e bastidores da pesquisa* *(Ref: Harry Potter)*
 
 ---
 
-## 2️⃣ Etapa 2: Roteiro do Episódio 01
+## 📝 Etapa 2: Roteiro do Episódio Piloto
 
 ### Prompt Utilizado
 ```markdown
@@ -112,72 +106,94 @@ O formato do roteiro deve ser:
 - Não ultrapasse 5 minutos de duração.
 ```
 
-### Saída Gerada (Roteiro Completo)
+### Saída Gerada (Duração estimada: 3 a 4 min)
 
-**[INTRODUÇÃO]**  
-*(Música de fundo épica e acelerada, com leve toque eletrônico, diminuindo o volume quando a voz entra)*
+**[INTRODUÇÃO]**
+> *(Música de fundo épica e acelerada, com leve toque eletrônico, diminuindo o volume quando a voz entra)*
+>
+> "Ei, pesquisador! Juan aqui! Você já parou para pensar que, enquanto você dorme, existe uma verdadeira batalha silenciosa acontecendo por trás de cada artigo científico publicado no mundo? Pois é! Quem é citado? Quem fica esquecido no lado sombrio das bases de dados? Será que os números realmente contam toda a história da ciência? Hoje a gente vai desvendar um efeito misterioso que deixa uns autores gigantes e outros invisíveis, e ainda te mostrar uma ferramenta gratuita que transforma montanhas de artigos em mapas dignos de ficção científica. Então já pega o seu café, ajusta o fone e bora pro episódio!"
 
-"Ei, pesquisador! Juan aqui! Você já parou para pensar que, enquanto você dorme, existe uma verdadeira batalha silenciosa acontecendo por trás de cada artigo científico publicado no mundo? Pois é! Quem é citado? Quem fica esquecido no lado sombrio das bases de dados? Será que os números realmente contam toda a história da ciência? Hoje a gente vai desvendar um efeito misterioso que deixa uns autores gigantes e outros invisíveis, e ainda te mostrar uma ferramenta gratuita que transforma montanhas de artigos em mapas dignos de ficção científica. Então já pega o seu café, ajusta o fone e bora pro episódio!"
+**[CURIOSIDADE 1]**
+> *(Transição sonora rápida)*
+>
+> "Vamos direto para a nossa primeira curiosidade: você já ouviu falar no **Efeito Mateus** na ciência? Não, não tem nada a ver com nenhum personagem de série — o nome vem de uma ideia bem antiga sobre como 'a quem muito tem, mais será dado'. Na pesquisa acadêmica, isso acontece o tempo todo!
+>
+> Imagina dois pesquisadores que chegam à mesma descoberta incrível, na mesma época. Um já é super famoso, cheio de prêmios e com milhares de citações. O outro está começando agora. Adivinha quem vai levar a maior parte do crédito e das citações? Quase sempre o que já é famoso! É como uma bola de neve: quanto mais conhecido o autor, mais fácil é o trabalho dele ser lido e citado de novo. Saber disso é libertador para quem está começando, porque te ajuda a olhar para as métricas com espírito crítico e não julgar a qualidade de uma pesquisa só pelo tamanho do nome na capa."
 
-**[CURIOSIDADE 1]**  
-*(Transição sonora rápida)*
+**[CURIOSIDADE 2]**
+> *(Transição sonora leve e curiosa)*
+>
+> "Agora, como é que a gente sobrevive a um mar de centenas ou milhares de artigos sem enlouquecer lendo um por um? É aí que entra a segunda curiosidade de hoje: o **VOSviewer**!
+>
+> Se você está dando os primeiros passos na pesquisa, pensa no VOSviewer como um mapa estelar da ciência. Ele é um programa gratuito onde você joga os dados baixados de uma base de artigos e, em poucos segundos, ele desenha uma rede cheia de bolinhas coloridas ligadas por linhas. Cada bolinha pode ser uma palavra-chave ou um autor. Quanto maior a bolinha, mais importante ou frequente ela é; quanto mais perto duas bolinhas estão, mais elas conversam entre si. Em vez de encarar uma planilha gigante e sem graça, você bate o olho na tela e já enxerga na hora quais são os assuntos mais quentes e quem está trabalhando junto na sua área!"
 
-"Vamos direto para a nossa primeira curiosidade: você já ouviu falar no **Efeito Mateus** na ciência? Não, não tem nada a ver com nenhum personagem de série — o nome vem de uma ideia bem antiga sobre como 'a quem muito tem, mais será dado'. Na pesquisa acadêmica, isso acontece o tempo todo!
-
-Imagina dois pesquisadores que chegam à mesma descoberta incrível, na mesma época. Um já é super famoso, cheio de prêmios e com milhares de citações. O outro está começando agora. Adivinha quem vai levar a maior parte do crédito e das citações? Quase sempre o que já é famoso! É como uma bola de neve: quanto mais conhecido o autor, mais fácil é o trabalho dele ser lido e citado de novo. Saber disso é libertador para quem está começando, porque te ajuda a olhar para as métricas com espírito crítico e não julgar a qualidade de uma pesquisa só pelo tamanho do nome na capa."
-
-**[CURIOSIDADE 2]**  
-*(Transição sonora leve e curiosa)*
-
-"Agora, como é que a gente sobrevive a um mar de centenas ou milhares de artigos sem enlouquecer lendo um por um? É aí que entra a segunda curiosidade de hoje: o **VOSviewer**!
-
-Se você está dando os primeiros passos na pesquisa, pensa no VOSviewer como um mapa estelar da ciência. Ele é um programa gratuito onde você joga os dados baixados de uma base de artigos e, em poucos segundos, ele desenha uma rede cheia de bolinhas coloridas ligadas por linhas. Cada bolinha pode ser uma palavra-chave ou um autor. Quanto maior a bolinha, mais importante ou frequente ela é; quanto mais perto duas bolinhas estão, mais elas conversam entre si. Em vez de encarar uma planilha gigante e sem graça, você bate o olho na tela e já enxerga na hora quais são os assuntos mais quentes e quem está trabalhando junto na sua área!"
-
-**[FINALIZAÇÃO]**  
-*(A música de fundo sobe levemente em tom animado e descontraído)*
-
-"Viu só? Explorar os dados da ciência não precisa ser nenhum bicho de sete cabeças — é quase como decifrar um mapa do tesouro com as ferramentas certas. Se esse episódio te ajudou a enxergar a pesquisa de um jeito diferente, compartilha com aquele colega de laboratório ou da turma que está sofrendo com a revisão de literatura. 
-
-A gente se encontra na próxima semana com mais redes, métricas e histórias dos bastidores da ciência. Eu sou o Juan e esse foi o Guerra nas Bases dessa semana."
-
-*(Trilha final sobe por 3 segundos e encerra)*
+**[FINALIZAÇÃO]**
+> *(A música de fundo sobe levemente em tom animado e descontraído)*
+>
+> "Viu só? Explorar os dados da ciência não precisa ser nenhum bicho de sete cabeças — é quase como decifrar um mapa do tesouro com as ferramentas certas. Se esse episódio te ajudou a enxergar a pesquisa de um jeito diferente, compartilha com aquele colega de laboratório ou da turma que está sofrendo com a revisão de literatura.
+>
+> A gente se encontra na próxima semana com mais redes, métricas e histórias dos bastidores da ciência. Eu sou o Juan e esse foi o Guerra nas Bases dessa semana."
+>
+> *(Trilha final sobe por 3 segundos e encerra)*
 
 ---
 
-## 3️⃣ Etapa 3: Prompts para a Capa do Podcast
+## 🎨 Etapa 3: Prompts para a Capa do Podcast
+
+Seguindo a fórmula: **`[o que você quer] + palavras de contexto de configurações e filtros + adjetivos da imagem`**.
 
 ### Versão para Nano Banana (Linguagem Natural)
 
-**Opção 1 — Fotorrealista e Cinematográfica:**
+**Opção 1 — Estilo Fotorrealista e Cinematográfico:**
 ```text
 A square 1:1 podcast cover illustration of a smiling researcher podcaster sitting in front of a studio microphone. In the background, glowing holographic network graphs and constellation nodes of scientific citations float in a deep space nebula atmosphere inspired by sci-fi. Shot with camera settings f/8, 1/100s, ISO 100, complex backlighting with blue and warm amber rim light, dynamic cinematic lighting, global illumination, realistic colors, photorealistic, ultra detailed.
 ```
 
-**Opção 2 — Retro / Pixel Art Isométrico:**
+**Opção 2 — Estilo Retro / Pixel Art Isométrico:**
 ```text
 A square 1:1 retro pixel art podcast cover. Isometric cube diorama of a sci-fi scholar character as a podcaster with a studio microphone inside a cozy futuristic desk setup displaying glowing network maps and data cubes. Down angle view, 8-bit game style, retro sprites, limited Game Boy color palette.
 ```
 
-### Versão Original para Midjourney (com flags)
+### Versão para Midjourney (com flags)
 
-**Opção 1 — Fotorrealista e Cinematográfica:**
+**Opção 1 — Estilo Fotorrealista e Cinematográfico:**
 ```text
 a smiling researcher podcaster sitting in front of a studio microphone, glowing holographic network graphs and constellation nodes of scientific citations floating in the background, deep space nebula atmosphere inspired by sci-fi, camera settings f/ 8, 1/ 100s, ISO 100, complex lighting, backlighting, blue and warm amber rim light, dynamic cinematic lighting, global illumination, ultra-high resolution, realistic filter of real colors, photo processing in 16K, cinematic, photorealistic, hyperrealistic, ultra realistic photography, ultra detailed --ar 1:1 --v 5.2
 ```
 
-**Opção 2 — Retro / Pixel Art Isométrico:**
+**Opção 2 — Estilo Retro / Pixel Art Isométrico:**
 ```text
 create a sci-fi scholar character as podcaster with a studio microphone inside a cozy futuristic desk setup displaying glowing network maps and data cubes, retro style, isometric, cube, game style, low resolution, down angle, game boy colors, 8 bits, retro sprites --ar 1:1 --v 5.2
 ```
 
 ---
 
-## 🚀 Como Submeter / Reproduzir
+## 🎧 Etapa 4: Síntese de Voz e Áudio (ElevenLabs)
 
-1. Faça o fork deste repositório.
-2. Gere a imagem da capa utilizando um dos prompts da Etapa 3 e salve na pasta `assets/`.
-3. *(Opcional)* Transforme o roteiro da Etapa 2 em áudio usando ferramentas como **ElevenLabs** ou **NotebookLM**.
-4. Faça o commit e envie o link do repositório na plataforma da DIO.me.
+Para transformar o roteiro em áudio, utilizamos a plataforma **[ElevenLabs](https://elevenlabs.io/)**.
+
+### Como gerar o áudio:
+1. Acesse o painel **Text to Speech** na ElevenLabs.
+2. Selecione uma voz em português (ou multilíngue) com tom dinâmico e comunicativo.
+3. Cole o **roteiro limpo** (sem as marcações de trilha sonora e rubricas entre parênteses) para evitar que a IA leia as instruções em voz alta.
+4. Gere o áudio, faça o download em `.mp3` e salve em `assets/episodio-01.mp3`.
+
+### Roteiro limpo usado na ElevenLabs
+```text
+Ei, pesquisador! Juan aqui! Você já parou para pensar que, enquanto você dorme, existe uma verdadeira batalha silenciosa acontecendo por trás de cada artigo científico publicado no mundo? Pois é! Quem é citado? Quem fica esquecido no lado sombrio das bases de dados? Será que os números realmente contam toda a história da ciência? Hoje a gente vai desvendar um efeito misterioso que deixa uns autores gigantes e outros invisíveis, e ainda te mostrar uma ferramenta gratuita que transforma montanhas de artigos em mapas dignos de ficção científica. Então já pega o seu café, ajusta o fone e bora pro episódio!
+
+Vamos direto para a nossa primeira curiosidade: você já ouviu falar no Efeito Mateus na ciência? Não, não tem nada a ver com nenhum personagem de série — o nome vem de uma ideia bem antiga sobre como 'a quem muito tem, mais será dado'. Na pesquisa acadêmica, isso acontece o tempo todo!
+
+Imagina dois pesquisadores que chegam à mesma descoberta incrível, na mesma época. Um já é super famoso, cheio de prêmios e com milhares de citações. O outro está começando agora. Adivinha quem vai levar a maior parte do crédito e das citações? Quase sempre o que já é famoso! É como uma bola de neve: quanto mais conhecido o autor, mais fácil é o trabalho dele ser lido e citado de novo. Saber disso é libertador para quem está começando, porque te ajuda a olhar para as métricas com espírito crítico e não julgar a qualidade de uma pesquisa só pelo tamanho do nome na capa.
+
+Agora, como é que a gente sobrevive a um mar de centenas ou milhares de artigos sem enlouquecer lendo um por um? É aí que entra a segunda curiosidade de hoje: o VOSviewer!
+
+Se você está dando os primeiros passos na pesquisa, pensa no VOSviewer como um mapa estelar da ciência. Ele é um programa gratuito onde você joga os dados baixados de uma base de artigos e, em poucos segundos, ele desenha uma rede cheia de bolinhas coloridas ligadas por linhas. Cada bolinha pode ser uma palavra-chave ou um autor. Quanto maior a bolinha, mais importante ou frequente ela é; quanto mais perto duas bolinhas estão, mais elas conversam entre si. Em vez de encarar uma planilha gigante e sem graça, você bate o olho na tela e já enxerga na hora quais são os assuntos mais quentes e quem está trabalhando junto na sua área!
+
+Viu só? Explorar os dados da ciência não precisa ser nenhum bicho de sete cabeças — é quase como decifrar um mapa do tesouro com as ferramentas certas. Se esse episódio te ajudou a enxergar a pesquisa de um jeito diferente, compartilha com aquele colega de laboratório ou da turma que está sofrendo com a revisão de literatura.
+
+A gente se encontra na próxima semana com mais redes, métricas e histórias dos bastidores da ciência. Eu sou o Juan e esse foi o Guerra nas Bases dessa semana.
+```
 
 ---
 
