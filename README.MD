@@ -5,7 +5,6 @@
 />
 </p>
 
-
 <p align="center">
     preview do podcast
 </p>
@@ -13,9 +12,10 @@
 <div align="center">
     <audio src="output/ElevenLabs_podcast_editado.MP3" controls title="Podcast editado"></audio>
 </div>
+
 # 🎙️ Guerra nas Bases — Podcast Gerado por IA
 
-Este repositório faz parte do desafio prático da **DIO.me** (*prompts-for-podcast-generate-by-ia*), cujo objetivo é documentar e aplicar técnicas de **Engenharia de Prompt** para conceber um podcast completo — do nome, roteiro e identidade visual até a síntese de voz — utilizando Inteligência Artificial generativa.
+Este repositório faz parte do desafio prático da **DIO.me** (*prompts-for-podcast-generate-by-ia*), cujo objetivo é documentar e aplicar técnicas de **Engenharia de Prompt** para conceber um podcast completo — do nome, roteiro e identidade visual até a síntese de voz e edição final — utilizando Inteligência Artificial generativa.
 
 Neste projeto, todos os prompts originais foram adaptados para o universo da **bibliometria e pesquisa acadêmica**, unindo divulgação científica com referências à cultura pop.
 
@@ -23,14 +23,15 @@ Neste projeto, todos os prompts originais foram adaptados para o universo da **b
 
 ## 🎯 Sobre o Projeto
 
-* **Nome do Podcast:** Guerra nas Bases
-* **Subtítulo:** *Redes, métricas e o despertar da ciência*
-* **Público-alvo:** Iniciantes na pesquisa acadêmica (estudantes de graduação e pós-graduação que estão começando a mapear a literatura).
-* **Apresentador:** Juan
-* **Ferramentas Utilizadas:**
-  * **Texto / Roteiro / Prompts:** Gemini
-  * **Imagem / Capa:** Nano Banana (adaptado também para Midjourney)
-  * **Áudio / Narração:** [ElevenLabs](https://elevenlabs.io/)
+- **Nome do Podcast:** Guerra nas Bases
+- **Subtítulo:** *Redes, métricas e o despertar da ciência*
+- **Público-alvo:** Iniciantes na pesquisa acadêmica (estudantes de graduação e pós-graduação que estão começando a mapear a literatura).
+- **Apresentador:** Juan
+- **Ferramentas Utilizadas:**
+  - **Texto / Roteiro / Prompts:** Gemini
+  - **Imagem / Capa:** Nano Banana (adaptado também para Midjourney)
+  - **Áudio / Narração:** [ElevenLabs](https://elevenlabs.io/)
+  - **Edição e Mixagem de Áudio:** [Clipchamp](https://clipchamp.com/)
 
 ---
 
@@ -38,15 +39,15 @@ Neste projeto, todos os prompts originais foram adaptados para o universo da **b
 
 ```text
 prompts-for-podcast-generate-by-ia/
-├── assets/                  # Capa gerada e áudio do episódio (ex: capa.png, episodio-01.mp3)
-├── src/prompts/                 # Prompts organizados por etapa
+├── assets/
+│   └── cover.jpeg                          # Capa do podcast
+├── output/
+│   └── ElevenLabs_podcast_editado.MP3      # Áudio final editado no Clipchamp
+├── src/prompts/                            # Prompts organizados por etapa
 │   ├── 01-nome-podcast.md
 │   ├── 02-roteiro-episodio.md
 │   └── 03-capa-podcast.md
-└── README.md                # Documentação completa do desafio
-```
-
----
+└── README.md                               # Documentação completa do desafio
 
 ## 🧠 Etapa 1: Criação do Nome do Podcast
 
@@ -196,7 +197,15 @@ A gente se encontra na próxima semana com mais redes, métricas e histórias do
 ```
 
 ---
+## 🎚️ Etapa 5: Edição e Mixagem de Áudio (Clipchamp)
+Após gerar a narração na ElevenLabs, o áudio foi finalizado e editado no Clipchamp, adicionando trilha sonora de fundo, transições suaves e ajuste de volume (ducking) para manter a voz clara e em destaque.
 
+### Processo realizado:
+1. Importação da faixa de narração gerada na ElevenLabs.
+2. Inserção de trilha sonora de fundo (background music) com controle de volume e fade in/out na abertura e no encerramento.
+3. Exportação do arquivo final editado e salvamento em output/ElevenLabs_podcast_editado.MP3.
+
+---
 Desenvolvido como parte do desafio de IA Generativa da [DIO.me](https://www.dio.me/).
 
 ⌨️ com 💜 por [Juan briceno](https://github.com/juanfisicobr)
