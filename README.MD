@@ -45,7 +45,7 @@ O projeto foi adaptado para o universo da **Bibliometria e Pesquisa Acadêmica**
 prompts-for-podcast-generate-by-ia/
 ├── assets/
 │   └── capa-guerra-nas-bases.jpeg
-├── prompts/
+├── src/prompts/
 │   ├── 01-nome-podcast.md
 │   ├── 02-roteiro-episodio.md
 │   └── 03-capa-podcast.md
